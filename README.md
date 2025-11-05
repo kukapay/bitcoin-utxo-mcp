@@ -6,6 +6,10 @@ An MCP server that tracks Bitcoin's Unspent Transaction Outputs (UTXO) and block
 ![Python Version](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Status](https://img.shields.io/badge/status-active-brightgreen.svg)
 
+<a href="https://glama.ai/mcp/servers/@kukapay/bitcoin-utxo-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@kukapay/bitcoin-utxo-mcp/badge" alt="bitcoin-utxo-mcp MCP server" />
+</a>
+
 ## Features
 
 - **Tools**:
@@ -112,4 +116,3 @@ Below are examples of natural language prompts you might use in an MCP-compatibl
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
