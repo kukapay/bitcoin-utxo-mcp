@@ -14,6 +14,10 @@ An MCP server that tracks Bitcoin's Unspent Transaction Outputs (UTXO) and block
 - **Prompt**:
   - `analyze_bitcoin_flow`: A reusable prompt template for LLMs to analyze Bitcoin funds flow, network health, and potential market impacts based on UTXO and block data.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-bitcoin-utxo-mcp).
+
 ## Installation
 
 ### Prerequisites
